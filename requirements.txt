@@ -1,0 +1,11 @@
+# PyTorch and related dependencies for CNN
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Existing dependencies (from paul.py)
+opencv-python>=4.5.0
+depthai>=2.0.0
+numpy>=1.21.0
+
+# Optional: For better progress tracking
+tqdm>=4.65.0
